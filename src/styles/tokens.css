@@ -1,0 +1,81 @@
+:root {
+  /* Studio dark surfaces */
+  --studio-bg: #090c12;
+  --studio-surface: #101520;
+  --studio-panel: #161c2a;
+  --studio-panel-elevated: #1c2436;
+  --studio-panel-hover: #212b40;
+  --studio-border: rgba(148, 163, 184, 0.15);
+  --studio-border-strong: rgba(148, 163, 184, 0.30);
+
+  /* Typography contrast (WCAG AA+) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #9aa8bd;
+  --text-muted: #68778f;
+
+  /* Semantic accents */
+  --accent-primary: #8b6cff;
+  --accent-primary-hover: #9f85ff;
+  --accent-primary-soft: rgba(139, 108, 255, 0.16);
+  --accent-primary-border: rgba(139, 108, 255, 0.42);
+
+  --status-pass: #10b981;
+  --status-pass-soft: rgba(16, 185, 129, 0.14);
+  --status-pass-border: rgba(16, 185, 129, 0.38);
+
+  --status-warn: #f59e0b;
+  --status-warn-soft: rgba(245, 158, 11, 0.14);
+  --status-warn-border: rgba(245, 158, 11, 0.38);
+
+  --status-error: #ef4444;
+  --status-error-soft: rgba(239, 68, 68, 0.14);
+  --status-error-border: rgba(239, 68, 68, 0.40);
+
+  --status-info: #38bdf8;
+  --status-info-soft: rgba(56, 189, 248, 0.14);
+
+  /* Mobile DM Chat Theme (Midnight Cool Indigo Glass) */
+  --dm-bg: #0c101c;
+  --dm-bg-gradient: radial-gradient(circle at 18% 12%, rgba(139, 108, 255, 0.18), transparent 46%),
+    radial-gradient(circle at 86% 80%, rgba(244, 114, 182, 0.12), transparent 44%),
+    linear-gradient(180deg, #0d1120 0%, #090c16 100%);
+  --dm-header-bg: rgba(17, 21, 36, 0.86);
+  --dm-bubble-npc: rgba(30, 38, 60, 0.92);
+  --dm-bubble-npc-border: rgba(148, 163, 184, 0.18);
+  --dm-bubble-user: linear-gradient(135deg, #ff7a59 0%, #e85577 100%);
+  --dm-event-bg: rgba(251, 191, 36, 0.11);
+  --dm-event-border: rgba(251, 191, 36, 0.35);
+
+  /* Mobile Living Room Theme (Late-night Warm Lamp Wood) */
+  --room-bg: #16100c;
+  --room-glass: rgba(24, 17, 13, 0.78);
+  --room-glass-border: rgba(251, 191, 36, 0.28);
+  --room-amber: #fbbf24;
+  --room-amber-glow: rgba(251, 191, 36, 0.45);
+  --room-hotspot-ring: rgba(251, 191, 36, 0.9);
+  --room-violet-ring: rgba(167, 139, 250, 0.9);
+
+  /* Typography & spacing scale */
+  --font-sans: 'Inter', 'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+  --radius-phone: 40px;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-phone: 0 28px 70px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.08),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
