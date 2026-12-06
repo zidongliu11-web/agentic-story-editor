@@ -71,6 +71,14 @@ export function saveLlmConfig(config: LlmConfig): void {
 }
 
 export async function checkServerHealth(): Promise<ServerHealthInfo> {
+  if (typeof window !== 'undefined' && window.location.hostname.endsWith('.github.io')) {
+    return {
+      reachable: false,
+      hasServerKey: false,
+      defaultModel: DEFAULT_LLM_CONFIG.model,
+      baseUrl: DEFAULT_LLM_CONFIG.baseUrl,
+    };
+  }
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 2500);
